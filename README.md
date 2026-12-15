@@ -9,17 +9,27 @@ Bluetooth. Named after Lex Murphy: *"It's a UNIX system! I know this!"*
 - **An opkg feed** of those packages, published on GitHub Pages.
 
 lex's own configuration (users, settings, applications) lives in a separate
-private repository that uses this feed.
+private repository that uses this feed. The packages are not lex-specific:
+any Calculinux device on the same release can use the feed.
+
+> **Mostly AI-written.** The recipes, scripts and documentation in this
+> repository are mostly written by AI assistants, guided and reviewed by a
+> human. Read them as you would a contribution from a capable stranger.
 
 ## Using the feed
 
 On a Calculinux device:
 
 ```sh
-echo 'src/gz lex-cortexa7t2hf-neon-vfpv4 https://lex-it-s-a-unix-system.github.io/meta-lex/cortexa7t2hf-neon-vfpv4' |
-    sudo tee /etc/opkg/lex-feed.conf
+feed=https://lex-it-s-a-unix-system.github.io/meta-lex
+for arch in cortexa7t2hf-neon-vfpv4 luckfox_lyra; do
+    echo "src/gz lex-$arch $feed/$arch"
+done | sudo tee /etc/opkg/lex-feed.conf
 sudo opkg update
 ```
+
+`cortexa7t2hf-neon-vfpv4` holds the packages, `luckfox_lyra` the
+machine-specific ones (kernel modules).
 
 
 | Package | Why |
@@ -30,6 +40,7 @@ sudo opkg update
 | `bluealsa` | Bluetooth audio |
 | `joe` | Joe's Own Editor |
 | `rtl-433`, `rtl-sdr` | RTL-SDR receivers |
+| kernel modules | USB Ethernet adapters and other modules Calculinux's kernel package leaves out |
 
 `lyra-term` (framebuffer font renderer, proof of concept) and `libtsm` are
 here as well but are not built by default.
@@ -67,9 +78,3 @@ layout:
   `ee83242` (kernel `6.1.99-rockchip-standard-r5`): an RTL8152 adapter loads
   `r8152` on hotplug and comes up as `eth0`. They must be rebuilt whenever
   Calculinux changes its kernel.
-
-## Developed with AI
-
-Recipes and scripts are largely written by AI assistants, guided
-and reviewed by a human. Read them as you would a contribution from a capable
-stranger.
