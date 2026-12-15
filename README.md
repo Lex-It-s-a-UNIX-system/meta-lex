@@ -16,7 +16,7 @@ private repository that uses this feed.
 On a Calculinux device:
 
 ```sh
-echo 'src/gz lex-cortexa7t2hf-neon-vfpv4 https://sa6anw.github.io/meta-lex/cortexa7t2hf-neon-vfpv4' |
+echo 'src/gz lex-cortexa7t2hf-neon-vfpv4 https://lex-it-s-a-unix-system.github.io/meta-lex/cortexa7t2hf-neon-vfpv4' |
     sudo tee /etc/opkg/lex-feed.conf
 sudo opkg update
 ```
