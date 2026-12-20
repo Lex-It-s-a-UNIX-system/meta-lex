@@ -42,6 +42,7 @@ machine-specific ones (kernel modules).
 | `rtl-433`, `rtl-sdr` | RTL-SDR receivers |
 | `python3` | Calculinux's Python 3.13 rebuilt with `socket.AF_BLUETOOTH` (RFCOMM, L2CAP, HCI) |
 | `python3-benlink`, `-bleak`, `-dbus-fast`, `-pydantic`, `-flask` | Bluetooth control of Benshi radios (VR-N76, UV-Pro, GA5WB) and a small web UI |
+| `python3-av` | PyAV 14.2, Python bindings for the feed's FFmpeg (audio rendering in benfox) |
 | kernel modules | USB Ethernet adapters and other modules Calculinux's kernel package leaves out |
 
 `bluez5-headers` only exists to build `python3`: it installs BlueZ's
