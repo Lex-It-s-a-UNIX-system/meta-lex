@@ -1,0 +1,3095 @@
+Package: age-plugin-yubikey
+Version: 0.5.1-r0
+Description: YubiKey plugin for age clients
+  An age plugin supporting YubiKeys and PIV hardware tokens
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT | Apache-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: age-plugin-yubikey
+Homepage: https://github.com/str4d/age-plugin-yubikey
+Depends: ccid, libgcc1 (>= 14.3.0), libpcsclite1 (>= 2.0.3), musl (>= 1.2.5+git0+c47ad25ea3), pcsc-lite
+Source: age-plugin-yubikey_0.5.1.bb
+Filename: age-plugin-yubikey_0.5.1-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 1202670
+MD5Sum: e4072e58d747744bc02c15a5b2f714f4
+
+Package: bluealsa
+Version: 4.3.0-r0
+Description: Bluetooth Audio ALSA Backend
+  BlueALSA is a replacement for BlueZ >= 5, with which one can achieve the
+  same Bluetooth audio profile support as with PulseAudio, but with fewer
+  dependencies and at a lower level in the software stack. It is designed
+  specifically for use on small, low-powered, dedicated audio or
+  audio/visual     systems where the high-level audio management features
+  of PulseAudio or     PipeWire are not required.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: bluealsa
+Homepage: https://github.com/Arkq/bluez-alsa
+Depends: bluez5 (>= 5.79), libasound2 (>= 1.2.13), libbsd0 (>= 0.12.2), libdbus-1-3 (>= 1.16.2), libglib-2.0-0 (>= 2.84.0), libncursesw6 (>= 6.5), libsbc1 (>= 2.0), libtinfo6 (>= 6.5), musl (>= 1.2.5+git0+c47ad25ea3)
+Recommends: bluealsa-aplay
+Source: bluealsa_4.3.0.bb
+Filename: bluealsa_4.3.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 106300
+MD5Sum: 7060c766dff277aa57a541fa3a9fa44b
+
+Package: bluealsa-aplay
+Version: 4.3.0-r0
+Description: Bluetooth Audio ALSA Backend
+  BlueALSA is a replacement for BlueZ >= 5, with which one can achieve the
+  same Bluetooth audio profile support as with PulseAudio, but with fewer
+  dependencies and at a lower level in the software stack. It is designed
+  specifically for use on small, low-powered, dedicated audio or
+  audio/visual     systems where the high-level audio management features
+  of PulseAudio or     PipeWire are not required.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: bluealsa
+Homepage: https://github.com/Arkq/bluez-alsa
+Depends: bluez5 (>= 5.79), libasound2 (>= 1.2.13), libdbus-1-3 (>= 1.16.2), musl (>= 1.2.5+git0+c47ad25ea3)
+Source: bluealsa_4.3.0.bb
+Filename: bluealsa-aplay_4.3.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 22222
+MD5Sum: b7bde67068f05f2ce3a7ea5c57753944
+
+Package: bluez5-headers
+Version: 5.79-r0
+Description: BlueZ C headers only, for building CPython with AF_BLUETOOTH
+  Installs <bluetooth/*.h> under /usr/include/bluez5-headers from the BlueZ
+  sources without building BlueZ. python3 cannot depend on bluez5 itself:
+  bluez5 needs libical, which needs python3 (a dependency loop).
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: bluez5-headers
+Homepage: https://www.bluez.org
+Source: bluez5-headers_5.79.bb
+Filename: bluez5-headers_5.79-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 696
+MD5Sum: 537c060c44d0ee4e1258e1550ac8bc14
+
+Package: ccid
+Version: 1.5.5-r0
+Description: Generic USB CCID smart card reader driver
+  Generic USB CCID smart card reader driver.
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ccid
+Homepage: https://ccid.apdu.fr/
+Depends: libusb-1.0-0 (>= 1.0.27), musl (>= 1.2.5+git0+c47ad25ea3), pcsc-lite
+Source: ccid_1.5.5.bb
+Filename: ccid_1.5.5-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 63496
+MD5Sum: dc81bdb542adb0ee0f510c716c744dfb
+
+Package: ffmpeg
+Version: 7.1.1-r0.tyt1
+Description: A complete, cross-platform solution to record, convert and stream audio and video.
+  FFmpeg is the leading multimedia framework, able to decode, encode,
+  transcode,                mux, demux, stream, filter and play pretty much
+  anything that humans and machines                have created. It
+  supports the most obscure ancient formats up to the cutting edge.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ffmpeg
+Homepage: https://www.ffmpeg.org/
+Depends: libavcodec61 (>= 7.1.1), libavdevice61 (>= 7.1.1), libavfilter10 (>= 7.1.1), libavformat61 (>= 7.1.1), libavutil59 (>= 7.1.1), libswresample5 (>= 7.1.1), libswscale8 (>= 7.1.1), musl (>= 1.2.5+git0+c47ad25ea3)
+Source: ffmpeg_7.1.1.bb
+Filename: ffmpeg_7.1.1-r0.tyt1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 214908
+MD5Sum: f1831e2be0358fc50b814521045fa060
+
+Package: ffmpeg-examples
+Version: 7.1.1-r0.tyt1
+Description: A complete, cross-platform solution to record, convert and stream audio and video.
+  FFmpeg is the leading multimedia framework, able to decode, encode,
+  transcode,                mux, demux, stream, filter and play pretty much
+  anything that humans and machines                have created. It
+  supports the most obscure ancient formats up to the cutting edge.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-or-later & LGPL-2.1-or-later & ISC & MIT & BSD-2-Clause & BSD-3-Clause & IJG
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ffmpeg
+Homepage: https://www.ffmpeg.org/
+Source: ffmpeg_7.1.1.bb
+Filename: ffmpeg-examples_7.1.1-r0.tyt1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 48616
+MD5Sum: d940df830547646e8eb8666b1f2b01b3
+
+Package: joe
+Version: 4.6-r0
+Description: Console text editor with good functionality, good choice for vi-haters
+  Console text editor with good functionality, good choice for vi-haters.
+Section: console/utils
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: joe
+Homepage: http://joe-editor.sourceforge.net/
+Depends: desktop-file-utils, libtinfo6 (>= 6.5), musl (>= 1.2.5+git0+c47ad25ea3), ncurses-terminfo
+Source: joe_4.6.bb
+Filename: joe_4.6-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 445176
+MD5Sum: f5373acbbf53f88dcfcb3477528dac90
+
+Package: libavcodec61
+Version: 7.1.1-r0.tyt1
+Description: A complete, cross-platform solution to record, convert and stream audio and video.
+  FFmpeg is the leading multimedia framework, able to decode, encode,
+  transcode,                mux, demux, stream, filter and play pretty much
+  anything that humans and machines                have created. It
+  supports the most obscure ancient formats up to the cutting edge.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ffmpeg
+Homepage: https://www.ffmpeg.org/
+Depends: libavutil59 (>= 7.1.1), liblzma5 (>= 5.6.4), libswresample5 (>= 7.1.1), libtheora (>= 1.1.1), libz1 (>= 1.3.1), musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: libavcodec
+Source: ffmpeg_7.1.1.bb
+Filename: libavcodec61_7.1.1-r0.tyt1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 6151504
+MD5Sum: 22d480deb480b3b1b9f9c4f7014e395a
+
+Package: libavdevice61
+Version: 7.1.1-r0.tyt1
+Description: A complete, cross-platform solution to record, convert and stream audio and video.
+  FFmpeg is the leading multimedia framework, able to decode, encode,
+  transcode,                mux, demux, stream, filter and play pretty much
+  anything that humans and machines                have created. It
+  supports the most obscure ancient formats up to the cutting edge.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ffmpeg
+Homepage: https://www.ffmpeg.org/
+Depends: libasound2 (>= 1.2.13), libavcodec61 (>= 7.1.1), libavfilter10 (>= 7.1.1), libavformat61 (>= 7.1.1), libavutil59 (>= 7.1.1), libdrm2 (>= 2.4.124), musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: libavdevice
+Source: ffmpeg_7.1.1.bb
+Filename: libavdevice61_7.1.1-r0.tyt1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 31838
+MD5Sum: ee9f4f9df58e560ff0958754de0d7fe5
+
+Package: libavfilter10
+Version: 7.1.1-r0.tyt1
+Description: A complete, cross-platform solution to record, convert and stream audio and video.
+  FFmpeg is the leading multimedia framework, able to decode, encode,
+  transcode,                mux, demux, stream, filter and play pretty much
+  anything that humans and machines                have created. It
+  supports the most obscure ancient formats up to the cutting edge.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ffmpeg
+Homepage: https://www.ffmpeg.org/
+Depends: libavcodec61 (>= 7.1.1), libavformat61 (>= 7.1.1), libavutil59 (>= 7.1.1), libswresample5 (>= 7.1.1), libswscale8 (>= 7.1.1), musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: libavfilter
+Source: ffmpeg_7.1.1.bb
+Filename: libavfilter10_7.1.1-r0.tyt1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 1436410
+MD5Sum: 448a6ab2e82fcc5697857ba5a06e7931
+
+Package: libavformat61
+Version: 7.1.1-r0.tyt1
+Description: A complete, cross-platform solution to record, convert and stream audio and video.
+  FFmpeg is the leading multimedia framework, able to decode, encode,
+  transcode,                mux, demux, stream, filter and play pretty much
+  anything that humans and machines                have created. It
+  supports the most obscure ancient formats up to the cutting edge.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ffmpeg
+Homepage: https://www.ffmpeg.org/
+Depends: libavcodec61 (>= 7.1.1), libavutil59 (>= 7.1.1), libbz2-1 (>= 1.0.8), libcrypto3 (>= 3.4.2), libssl3 (>= 3.4.2), libz1 (>= 1.3.1), musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: libavformat
+Source: ffmpeg_7.1.1.bb
+Filename: libavformat61_7.1.1-r0.tyt1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 1203692
+MD5Sum: 84480f82fe4d019b02b19c7ba1681026
+
+Package: libavutil59
+Version: 7.1.1-r0.tyt1
+Description: A complete, cross-platform solution to record, convert and stream audio and video.
+  FFmpeg is the leading multimedia framework, able to decode, encode,
+  transcode,                mux, demux, stream, filter and play pretty much
+  anything that humans and machines                have created. It
+  supports the most obscure ancient formats up to the cutting edge.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ffmpeg
+Homepage: https://www.ffmpeg.org/
+Depends: libcrypto3 (>= 3.4.2), libdrm2 (>= 2.4.124), musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: libavutil
+Source: ffmpeg_7.1.1.bb
+Filename: libavutil59_7.1.1-r0.tyt1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 322316
+MD5Sum: 71aaa60f3249350c3451fbe53ad3a6d4
+
+Package: libpcsclite1
+Version: 2.0.3-r0
+Description: PC/SC Lite smart card framework and applications
+  PC/SC Lite smart card framework and applications.
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: pcsc-lite
+Homepage: https://pcsclite.apdu.fr/
+Depends: musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: pcsc-lite-lib
+Source: pcsc-lite_2.0.3.bb
+Filename: libpcsclite1_2.0.3-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 15452
+MD5Sum: 88fb6d921c5b39f8900ac180bb7cb588
+
+Package: libpython3.13-1.0
+Version: 3.13.4-r0.lex1
+Description: The Python Programming Language
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: libpython3
+Source: python3_3.13.4.bb
+Filename: libpython3.13-1.0_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 1559604
+MD5Sum: d3b73e565237c450b83a17348b83b16f
+
+Package: librtlsdr-bin
+Version: 2.0.2-r0
+Description: Software to turn the RTL2832U into a SDR
+  Software to turn the RTL2832U into a SDR.
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: rtl-sdr
+Homepage: http://sdr.osmocom.org/trac/wiki/rtl-sdr
+Depends: librtlsdr0 (>= 2.0.2), musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: rtl-sdr-bin
+Source: rtl-sdr_git.bb
+Filename: librtlsdr-bin_2.0.2-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 42774
+MD5Sum: 4b5844a1324d181820bbe75291ab315c
+
+Package: librtlsdr0
+Version: 2.0.2-r0
+Description: Software to turn the RTL2832U into a SDR
+  Software to turn the RTL2832U into a SDR.
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: rtl-sdr
+Homepage: http://sdr.osmocom.org/trac/wiki/rtl-sdr
+Depends: libusb-1.0-0 (>= 1.0.27), musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: rtl-sdr
+Source: rtl-sdr_git.bb
+Filename: librtlsdr0_2.0.2-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 25758
+MD5Sum: 63b2e3c52cb5deed7300cbbabe2be933
+
+Package: libswresample5
+Version: 7.1.1-r0.tyt1
+Description: A complete, cross-platform solution to record, convert and stream audio and video.
+  FFmpeg is the leading multimedia framework, able to decode, encode,
+  transcode,                mux, demux, stream, filter and play pretty much
+  anything that humans and machines                have created. It
+  supports the most obscure ancient formats up to the cutting edge.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ffmpeg
+Homepage: https://www.ffmpeg.org/
+Depends: libavutil59 (>= 7.1.1), musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: libswresample
+Source: ffmpeg_7.1.1.bb
+Filename: libswresample5_7.1.1-r0.tyt1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 42256
+MD5Sum: dca1d91b362f2642316cc431545a111b
+
+Package: libswscale8
+Version: 7.1.1-r0.tyt1
+Description: A complete, cross-platform solution to record, convert and stream audio and video.
+  FFmpeg is the leading multimedia framework, able to decode, encode,
+  transcode,                mux, demux, stream, filter and play pretty much
+  anything that humans and machines                have created. It
+  supports the most obscure ancient formats up to the cutting edge.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ffmpeg
+Homepage: https://www.ffmpeg.org/
+Depends: libavutil59 (>= 7.1.1), musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: libswscale
+Source: ffmpeg_7.1.1.bb
+Filename: libswscale8_7.1.1-r0.tyt1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 162854
+MD5Sum: 83c4ead5cb203a240659561f3457c9bd
+
+Package: pcsc-lite
+Version: 2.0.3-r0
+Description: PC/SC Lite smart card framework and applications
+  PC/SC Lite smart card framework and applications.
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: pcsc-lite
+Homepage: https://pcsclite.apdu.fr/
+Depends: libsystemd0 (>= 257.6), libudev1 (>= 257.6), musl (>= 1.2.5+git0+c47ad25ea3)
+Recommends: ccid
+Provides: pcsc-lite-systemd
+Replaces: pcsc-lite-systemd
+Conflicts: pcsc-lite-systemd
+Source: pcsc-lite_2.0.3.bb
+Filename: pcsc-lite_2.0.3-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 52308
+MD5Sum: 18e8d4f112f966dd9cc4d23de2b8d95c
+
+Package: pcsc-lite-spy
+Version: 2.0.3-r0
+Description: PC/SC Lite smart card framework and applications
+  PC/SC Lite smart card framework and applications.
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-3.0-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: pcsc-lite
+Homepage: https://pcsclite.apdu.fr/
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: pcsc-lite_2.0.3.bb
+Filename: pcsc-lite-spy_2.0.3-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 16912
+MD5Sum: d39d1741d2871bb15a3f5eb6881178d1
+
+Package: python3
+Version: 3.13.4-r0.lex1
+Description: The Python Programming Language
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core
+Source: python3_3.13.4.bb
+Filename: python3_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 730
+MD5Sum: 208113de9448d1c389f66cabace83a15
+
+Package: python3-annotated-types
+Version: 0.7.0-r0
+Description: Reusable constraint types to use with typing.Annotated
+  .
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-annotated-types
+Depends: python3-core, python3-typing-extensions
+Source: python3-annotated-types_0.7.0.bb
+Filename: python3-annotated-types_0.7.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 23326
+MD5Sum: c414b81aa113634fa4949bc86c55b413
+
+Package: python3-ansi2html
+Version: 1.9.2-r0
+Description: python3-ansi2html version 1.9.2-r0
+  python3-ansi2html version 1.9.2-r0.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-3.0-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-ansi2html
+Homepage: https://github.com/pycontribs/ansi2html
+Depends: python3-compression, python3-core
+Source: python3-ansi2html_1.9.2.bb
+Filename: python3-ansi2html_1.9.2-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 36302
+MD5Sum: f72bdb5108a203bace53f000a1fedbe8
+
+Package: python3-appdirs
+Version: 1.4.4-r0
+Description: A small Python module for determining appropriate + platform-specific dirs, e.g. a user data dir.
+  A small Python module for determining appropriate + platform-specific
+  dirs, e.g. a user data dir..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-appdirs
+Depends: python3-core
+Source: python3-appdirs_1.4.4.bb
+Filename: python3-appdirs_1.4.4-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 17104
+MD5Sum: c6822d22ae07cf5bad597083133fd385
+
+Package: python3-asgiref
+Version: 3.8.1-r0
+Description: python3-asgiref version 3.8.1-r0
+  ASGI is a standard for Python asynchronous web apps and servers to
+  communicate with each other, and positioned as an asynchronous successor
+  to WSGI.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-asgiref
+Homepage: https://pypi.org/project/asgiref/
+Depends: python3-core
+Source: python3-asgiref_3.8.1.bb
+Filename: python3-asgiref_3.8.1-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 50904
+MD5Sum: 29ad6bd08777011631e3d194d800c881
+
+Package: python3-aspectlib
+Version: 2.0.0-r0
+Description: An aspect-oriented programming, monkey-patch and decorators library.
+  It is useful when changing behavior in existing code is desired. It
+  includes tools for debugging and testing: simple mock/record and a
+  complete capture/replay framework.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-2-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-aspectlib
+Homepage: https://github.com/ionelmc/python-aspectlib
+Depends: python3-core, python3-fields, python3-logging
+Source: python3-aspectlib_2.0.0.bb
+Filename: python3-aspectlib_2.0.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 60214
+MD5Sum: c7f0aec3f4c007b3a603981aa7d616dc
+
+Package: python3-astroid
+Version: 3.3.9-r0
+Description: An abstract syntax tree for Python with inference support.
+  An abstract syntax tree for Python with inference support..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-only
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-astroid
+Homepage: https://pypi.python.org/pypi/astroid
+Depends: python3-core, python3-lazy-object-proxy, python3-logging, python3-setuptools, python3-six, python3-typing-extensions, python3-wrapt
+Source: python3-astroid_3.3.9.bb
+Filename: python3-astroid_3.3.9-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 609116
+MD5Sum: 000042aed28a40aa00157bdbb479ab2f
+
+Package: python3-astroid-tests
+Version: 3.3.9-r0
+Description: An abstract syntax tree for Python with inference support.
+  An abstract syntax tree for Python with inference support..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-only
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-astroid
+Homepage: https://pypi.python.org/pypi/astroid
+Depends: python3-unittest, python3-xml
+Source: python3-astroid_3.3.9.bb
+Filename: python3-astroid-tests_3.3.9-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 4244
+MD5Sum: 70b9c12031d0bcce3d3006712451109c
+
+Package: python3-asttokens
+Version: 3.0.0-r0
+Description: The asttokens module annotates Python abstract syntax trees (ASTs)
+  The asttokens module annotates Python abstract syntax trees (ASTs).
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: Apache-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-asttokens
+Homepage: https://github.com/gristlabs/asttokens
+Depends: python3-core, python3-six
+Source: python3-asttokens_3.0.0.bb
+Filename: python3-asttokens_3.0.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 48360
+MD5Sum: 809bd4a60f66edc2d45fdeb8882b7be2
+
+Package: python3-asyncio
+Version: 3.13.4-r0.lex1
+Description: Python Asynchronous I/O
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core, python3-io, python3-logging, python3-netclient, python3-numbers, python3-stringold
+Source: python3_3.13.4.bb
+Filename: python3-asyncio_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 403066
+MD5Sum: 52baaaa6a74831ca3791a146239fbed4
+
+Package: python3-audio
+Version: 3.13.4-r0.lex1
+Description: Python Audio Handling
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core
+Source: python3_3.13.4.bb
+Filename: python3-audio_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 17390
+MD5Sum: 6f4fa5450e1489c62ea8a50ce38130ac
+
+Package: python3-av
+Version: 14.2.0-r0
+Description: Pythonic bindings for FFmpeg's libraries (PyAV)
+  Pythonic bindings for FFmpeg's libraries (PyAV).
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-av
+Homepage: https://github.com/PyAV-Org/PyAV
+Depends: libavcodec61 (>= 7.1.1), libavdevice61 (>= 7.1.1), libavfilter10 (>= 7.1.1), libavformat61 (>= 7.1.1), libavutil59 (>= 7.1.1), libswresample5 (>= 7.1.1), libswscale8 (>= 7.1.1), musl (>= 1.2.5+git0+c47ad25ea3), python3-core, python3-io, python3-logging, python3-numbers
+Source: python3-av_14.2.0.bb
+Filename: python3-av_14.2.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 1386666
+MD5Sum: 9a80f4dc842fada266ffcb7c35d5c76c
+
+Package: python3-benlink
+Version: 0.1.1+git0+c4b9d22112-r0
+Description: Bluetooth library for Benshi radios (Vero VR-N76, RadioOddity GA5WB, BTech UV-Pro)
+  Bluetooth library for Benshi radios (Vero VR-N76, RadioOddity GA5WB,
+  BTech UV-Pro).
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: Apache-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-benlink
+Homepage: https://github.com/khusmann/benlink
+Depends: python3-asyncio, python3-bleak, python3-core, python3-pydantic, python3-typing-extensions
+Source: python3-benlink_git.bb
+Filename: python3-benlink_0.1.1+git0+c4b9d22112-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 114502
+MD5Sum: 8cf6424ac58f1b16a96bdc0fe87d2d39
+
+Package: python3-black
+Version: 25.1.0-r0
+Description: The uncompromising code formatter.
+  The uncompromising code formatter..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-black
+Depends: python3-click, python3-core, python3-mypy-extensions, python3-packaging, python3-pathspec, python3-platformdirs, python3-tomli, python3-typing-extensions
+Source: python3-black_25.1.0.bb
+Filename: python3-black_25.1.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 454754
+MD5Sum: 51150b0b636e400512fe2d03c7b3080d
+
+Package: python3-bleak
+Version: 0.22.3-r0
+Description: Bleak is a GATT client software, capable of connecting to BLE devices acting as GATT servers.
+  Bleak is a GATT client software, capable of connecting to BLE devices
+  acting as GATT servers..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-bleak
+Homepage: https://github.com/hbldh/bleak
+Depends: python3-core (>> 3.8), python3-dbus-fast, python3-xml
+Source: python3-bleak_0.22.3.bb
+Filename: python3-bleak_0.22.3-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 321952
+MD5Sum: 530458e4248e2cca4a1f3c69427fcb5f
+
+Package: python3-blinker
+Version: 1.9.0-r0
+Description: python3-blinker version 1.9.0-r0
+  Fast, simple object-to-object and broadcast signaling.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-blinker
+Depends: python3-asyncio, python3-core
+Source: python3-blinker_1.9.0.bb
+Filename: python3-blinker_1.9.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 17192
+MD5Sum: 84869836ca7e1737983bdb3b4249f879
+
+Package: python3-cachetools
+Version: 5.5.2-r0
+Description: Extensible memoizing collections and decorators
+  This module provides various memoizing collections and decorators,
+  including variants of the Python 3 Standard Library @lru_cache function
+  decorator.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-cachetools
+Homepage: https://github.com/tkem/cachetools
+Depends: python3-core, python3-math
+Source: python3-cachetools_5.5.2.bb
+Filename: python3-cachetools_5.5.2-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 28618
+MD5Sum: fd30d6d036e2b38a296c74d548436e40
+
+Package: python3-cloudpickle
+Version: 3.1.1-r0
+Description: Pickler class to extend the standard pickle.Pickler functionality
+  cloudpickle makes it possible to serialize Python constructs not
+  supported by the default pickle module from the Python standard
+  library.cloudpickle is especially useful for cluster computing where
+  Python code is shipped over the network to execute on remote hosts,
+  possibly close to the data.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-cloudpickle
+Homepage: https://github.com/cloudpipe/cloudpickle
+Depends: python3-core
+Source: python3-cloudpickle_3.1.1.bb
+Filename: python3-cloudpickle_3.1.1-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 43204
+MD5Sum: 70efa1ea52d83f7e4dba44489073558f
+
+Package: python3-cmd2
+Version: 2.5.11-r0
+Description: Extra features for standard library's cmd module
+  Extra features for standard library's cmd module.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-cmd2
+Homepage: https://github.com/python-cmd2/cmd2
+Depends: python3-attrs, python3-colorama, python3-compression, python3-core, python3-json, python3-numbers, python3-pydoc, python3-pyperclip, python3-wcwidth
+Source: python3-cmd2_2.5.11.bb
+Filename: python3-cmd2_2.5.11-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 352944
+MD5Sum: 2c8d0e777ba2f54756c1232a9ede74af
+
+Package: python3-codecs
+Version: 3.13.4-r0.lex1
+Description: Python codec
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3_3.13.4.bb
+Filename: python3-codecs_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 13352
+MD5Sum: d421fa26a87462256e4cbd8958a4f0f2
+
+Package: python3-colorama
+Version: 0.4.6-r0
+Description: Cross-platform colored terminal text.
+  Cross-platform colored terminal text..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-colorama
+Homepage: https://github.com/tartley/colorama
+Depends: python3-core
+Source: python3-colorama_0.4.6.bb
+Filename: python3-colorama_0.4.6-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 52902
+MD5Sum: 4b7bc358318628d5161b3bb978e3ef85
+
+Package: python3-compile
+Version: 3.13.4-r0.lex1
+Description: Python bytecode compilation support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core
+Source: python3_3.13.4.bb
+Filename: python3-compile_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 29868
+MD5Sum: df5e74e6a8a1224ff92c49cc74a87a90
+
+Package: python3-compression
+Version: 3.13.4-r0.lex1
+Description: Python high-level compression support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core
+Source: python3_3.13.4.bb
+Filename: python3-compression_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 173142
+MD5Sum: a68eab131eeeff1a5dd24e00e9434c56
+
+Package: python3-core
+Version: 3.13.4-r0.lex1
+Description: Python interpreter and core modules
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: libbz2-1 (>= 1.0.8), libedit0 (>= 20250104-3.1), liblzma5 (>= 5.6.4), libpython3.13-1.0 (>= 3.13.4), libz1 (>= 1.3.1), musl (>= 1.2.5+git0+c47ad25ea3), python3-compression
+Source: python3_3.13.4.bb
+Filename: python3-core_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 2673794
+MD5Sum: 3fd6915a65179a32275d33974d2f8898
+
+Package: python3-covdefaults
+Version: 2.3.0-r0
+Description: A coverage plugin to provide sensible default settings
+  A coverage plugin to provide sensible default settings.
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-covdefaults
+Homepage: https://github.com/asottile/covdefaults
+Depends: python3-core, python3-coverage
+Source: python3-covdefaults_2.3.0.bb
+Filename: python3-covdefaults_2.3.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 8354
+MD5Sum: 1177008c1f9248e046dc530ca01d1895
+
+Package: python3-crypt
+Version: 3.13.4-r0.lex1
+Description: Python basic cryptographic and hashing support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: libcrypto3 (>= 3.4.2), musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Recommends: ca-certificates, openssl
+Source: python3_3.13.4.bb
+Filename: python3-crypt_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 90638
+MD5Sum: b63f16007687dd2b0dd35be1737159bb
+
+Package: python3-ctypes
+Version: 3.13.4-r0.lex1
+Description: Python C types support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: libffi8 (>= 3.4.7), musl (>= 1.2.5+git0+c47ad25ea3), python3-core, python3-io, python3-math
+Source: python3_3.13.4.bb
+Filename: python3-ctypes_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 104416
+MD5Sum: 0a26e58fd6fb6395de9bff026182cded
+
+Package: python3-curses
+Version: 3.13.4-r0.lex1
+Description: Python curses support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: libncursesw6 (>= 6.5), libpanelw6 (>= 6.5), libtinfo6 (>= 6.5), musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3_3.13.4.bb
+Filename: python3-curses_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 61942
+MD5Sum: 3a622e7856e4e0268b1111567701c8f0
+
+Package: python3-datetime
+Version: 3.13.4-r0.lex1
+Description: Python calendar and time support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3_3.13.4.bb
+Filename: python3-datetime_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 82704
+MD5Sum: 3afd23e40fecde936e2656eda84b5478
+
+Package: python3-dateutil
+Version: 2.9.0-r0
+Description: Extensions to the standard Python datetime module
+  The dateutil module provides powerful extensions to the datetime module
+  available in the Python standard library.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause & Apache-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-dateutil
+Homepage: https://dateutil.readthedocs.org
+Depends: python3-core, python3-datetime, python3-numbers, python3-six, python3-stringold
+Source: python3-dateutil_2.9.0.bb
+Filename: python3-dateutil_2.9.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 177974
+MD5Sum: c11dbcc2f1dc386f6cfc36b362f92b72
+
+Package: python3-dateutil-zoneinfo
+Version: 2.9.0-r0
+Description: Extensions to the standard Python datetime module
+  The dateutil module provides powerful extensions to the datetime module
+  available in the Python standard library.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause & Apache-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-dateutil
+Homepage: https://dateutil.readthedocs.org
+Source: python3-dateutil_2.9.0.bb
+Filename: python3-dateutil-zoneinfo_2.9.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 166074
+MD5Sum: a9d1c407ec5ca6a9f6c4282ace50671c
+
+Package: python3-db
+Version: 3.13.4-r0.lex1
+Description: Python file-based database support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: libgdbm-compat4 (>= 1.24), musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3_3.13.4.bb
+Filename: python3-db_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 24856
+MD5Sum: a9868a93525e87f7e050236ad72a061e
+
+Package: python3-dbus-fast
+Version: 2.44.1-r0
+Description: A faster version of dbus-next originally from the great DBus next library.
+  A faster version of dbus-next originally from the great DBus next
+  library..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-dbus-fast
+Homepage: https://github.com/bluetooth-devices/dbus-fast
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-async-timeout, python3-core (>= 3.7)
+Source: python3-dbus-fast_2.44.1.bb
+Filename: python3-dbus-fast_2.44.1-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 856136
+MD5Sum: 19dc4e04e57c954832c1caefe1afc927
+
+Package: python3-debugger
+Version: 3.13.4-r0.lex1
+Description: Python debugger
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core, python3-pprint, python3-shell, python3-stringold
+Source: python3_3.13.4.bb
+Filename: python3-debugger_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 91026
+MD5Sum: 20e6361d16dcf43d880c75623af2fe5e
+
+Package: python3-difflib
+Version: 3.13.4-r0.lex1
+Description: Python helpers for computing deltas between objects
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core
+Source: python3_3.13.4.bb
+Filename: python3-difflib_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 50596
+MD5Sum: 993a6958361ea48bc21543bf685b321a
+
+Package: python3-dill
+Version: 0.3.9-r0
+Description: Serialize all of python
+  Serialize all of python.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-dill
+Homepage: https://pypi.org/project/dill/
+Depends: python3-core, python3-logging, python3-multiprocessing, python3-profile
+Source: python3-dill_0.3.9.bb
+Filename: python3-dill_0.3.9-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 254984
+MD5Sum: f9c1cc4cc18c34936db5d7ae1acb99f4
+
+Package: python3-dirty-equals
+Version: 0.9.0-r0
+Description: Doing dirty (but extremely useful) things with equals.
+  dirty-equals is a python library that (mis)uses the __eq__ method to make
+  python code (generally unit tests) more declarative and therefore easier
+  to read and write.dirty-equals can be used in whatever context you like,
+  but it comes into its own when writing unit tests for applications where
+  you're commonly checking the response to API calls and the contents of a
+  database.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-dirty-equals
+Homepage: https://github.com/samuelcolvin/dirty-equals
+Depends: python3-core, python3-json, python3-netclient, python3-pytz
+Source: python3-dirty-equals_0.9.0.bb
+Filename: python3-dirty-equals_0.9.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 62426
+MD5Sum: 1aab9b0ad59b813a754ca4d457c495cb
+
+Package: python3-distlib
+Version: 0.3.9-r0
+Description: A library which implements low-level functions that relate to packaging and distribution of Python software.
+  A library which implements low-level functions that relate to packaging
+  and distribution of Python software..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-distlib
+Homepage: https://github.com/pypa/distlib
+Depends: python3-core
+Source: python3-distlib_0.3.9.bb
+Filename: python3-distlib_0.3.9-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 495964
+MD5Sum: d113a1e8180e4632c5e5b899c901870a
+
+Package: python3-dnspython
+Version: 2.7.0-r0
+Description: python3-dnspython version 2.7.0-r0
+  DNS toolkit for Python
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: ISC
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-dnspython
+Homepage: https://www.dnspython.org/
+Depends: python3-core, python3-crypt, python3-io, python3-math, python3-netclient, python3-numbers, python3-threading
+Source: python3-dnspython_2.7.0.bb
+Filename: python3-dnspython_2.7.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 610864
+MD5Sum: 8d91ed456dff7e09bbbe6976c0e458f9
+
+Package: python3-doctest
+Version: 3.13.4-r0.lex1
+Description: Python framework for running examples in docstrings
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core, python3-debugger, python3-difflib, python3-pprint, python3-shell, python3-stringold, python3-unittest
+Source: python3_3.13.4.bb
+Filename: python3-doctest_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 68668
+MD5Sum: 9cbbf793180d0637d9e453d44147785b
+
+Package: python3-email
+Version: 3.13.4-r0.lex1
+Description: Python email support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core, python3-datetime, python3-io, python3-math, python3-mime, python3-netclient, python3-stringold
+Source: python3_3.13.4.bb
+Filename: python3-email_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 293696
+MD5Sum: 2a49c72d1ca5713223e284d77a345be1
+
+Package: python3-email-validator
+Version: 2.2.0-r0
+Description: A robust email address syntax and deliverability validation library.
+  A robust email address syntax and deliverability validation library..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: Unlicense
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-email-validator
+Depends: python3-core, python3-dnspython, python3-idna
+Source: python3-email-validator_2.2.0.bb
+Filename: python3-email-validator_2.2.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 51734
+MD5Sum: a70fb3d6fe69a89dc542b4fef5fbf91e
+
+Package: python3-ensurepip
+Version: 3.13.4-r0.lex1
+Description: Support for bootstrapping the pip installer
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core
+Source: python3_3.13.4.bb
+Filename: python3-ensurepip_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 1795454
+MD5Sum: 48e5d2d443879fee54ef0738c2f0f79b
+
+Package: python3-executing
+Version: 2.2.0-r0
+Description: Get the currently executing AST node of a frame, and other information
+  Get the currently executing AST node of a frame, and other information.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-executing
+Depends: python3-core
+Source: python3-executing_2.2.0.bb
+Filename: python3-executing_2.2.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 61694
+MD5Sum: 3ac8ca5b78fb0c452ab9659016278868
+
+Package: python3-fastjsonschema
+Version: 2.21.1-r0
+Description: Fastest Python implementation of JSON schema
+  Fastest Python implementation of JSON schema.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-fastjsonschema
+Homepage: https://github.com/seznam/python-fastjsonschema
+Depends: python3-core, python3-json, python3-numbers, python3-pickle, python3-urllib3
+Source: python3-fastjsonschema_2.21.1.bb
+Filename: python3-fastjsonschema_2.21.1-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 52560
+MD5Sum: ec5349bda9332a83f5e237018da23c9b
+
+Package: python3-fcntl
+Version: 3.13.4-r0.lex1
+Description: Python's fcntl interface
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core
+Source: python3_3.13.4.bb
+Filename: python3-fcntl_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 626
+MD5Sum: 0d149fd60250d1320716dc7607d196fc
+
+Package: python3-fields
+Version: 5.0.0-r0
+Description: Container class boilerplate killer.
+  Container class boilerplate killer..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-2-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-fields
+Homepage: https://github.com/ionelmc/python-fields
+Depends: python3-core
+Source: python3-fields_5.0.0.bb
+Filename: python3-fields_5.0.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 28100
+MD5Sum: 1614337abca75288e54bb4507f9a678f
+
+Package: python3-filelock
+Version: 3.18.0-r0
+Description: A single module, which implements a platform independent file lock in Python, which provides a simple way of inter-process communication
+  A single module, which implements a platform independent file lock in
+  Python, which provides a simple way of inter-process communication.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: Unlicense
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-filelock
+Homepage: https://py-filelock.readthedocs.io/
+Depends: python3-asyncio, python3-core, python3-logging
+Source: python3-filelock_3.18.0.bb
+Filename: python3-filelock_3.18.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 28530
+MD5Sum: e1d3a6d29d951ef660386f737d3bb140
+
+Package: python3-flask
+Version: 3.1.0-r0
+Description: A microframework based on Werkzeug, Jinja2 and good intentions
+  Flask is a microframework for Python based on Werkzeug, Jinja 2 and good
+  intentions. And before you ask: It’s BSD licensed!
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-flask
+Homepage: https://github.com/mitsuhiko/flask/
+Depends: python3-blinker, python3-click, python3-core, python3-importlib-metadata, python3-itsdangerous, python3-jinja2, python3-werkzeug
+Source: python3-flask_3.1.0.bb
+Filename: python3-flask_3.1.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 205484
+MD5Sum: 5448ea93861290c1f847b9cfe290213b
+
+Package: python3-gdbm
+Version: 3.13.4-r0.lex1
+Description: Python GNU database support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: libgdbm6 (>= 1.24), musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3_3.13.4.bb
+Filename: python3-gdbm_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 8500
+MD5Sum: f86d44872926665847d1d62b7cab6283
+
+Package: python3-git
+Version: 3.1.43-r0
+Description: Python library used to interact with Git repositories
+  GitPython provides object model read and write access to a git
+  repository. Access repository information conveniently, alter the index
+  directly, handle remotes, or go down to low-level object database access
+  with big-files support.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-git
+Homepage: http://github.com/gitpython-developers/GitPython
+Depends: git, python3-core, python3-datetime, python3-gitdb, python3-io, python3-logging, python3-math, python3-netclient, python3-stringold, python3-unittest, python3-unixadmin
+Source: python3-git_3.1.43.bb
+Filename: python3-git_3.1.43-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 439016
+MD5Sum: abd594a0453b22a4a63ce90ca793ada2
+
+Package: python3-gitdb
+Version: 4.0.12-r0
+Description: A pure-Python git object database
+  A pure-Python git object database.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-gitdb
+Homepage: http://github.com/gitpython-developers/gitdb
+Depends: python3-compression, python3-core, python3-crypt, python3-io, python3-mmap, python3-shell, python3-smmap
+Source: python3-gitdb_4.0.12.bb
+Filename: python3-gitdb_4.0.12-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 127520
+MD5Sum: 0279a818bc780377129dd21279290db2
+
+Package: python3-greenlet
+Version: 3.1.1-r0
+Description: Python lightweight in-process concurrent programming
+  Python lightweight in-process concurrent programming.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT & PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-greenlet
+Homepage: https://greenlet.readthedocs.io/en/latest/
+Depends: libgcc1 (>= 14.3.0), libstdc++6 (>= 14.3.0), musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3-greenlet_3.1.1.bb
+Filename: python3-greenlet_3.1.1-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 251642
+MD5Sum: 21659954a1d922279e23956d79be1131
+
+Package: python3-html
+Version: 3.13.4-r0.lex1
+Description: Python HTML processing support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core
+Source: python3_3.13.4.bb
+Filename: python3-html_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 79506
+MD5Sum: efb186e174d8926d3e3ba41596467f50
+
+Package: python3-idle
+Version: 3.13.4-r0.lex1
+Description: Python Integrated Development Environment
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core
+Source: python3_3.13.4.bb
+Filename: python3-idle_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 749452
+MD5Sum: 37aff165ed193f169bd28a0249bdf795
+
+Package: python3-image
+Version: 3.13.4-r0.lex1
+Description: Python graphical image handling
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core
+Source: python3_3.13.4.bb
+Filename: python3-image_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 4542
+MD5Sum: fcd1d2d1f0816c7baad4e1f7cc313388
+
+Package: python3-importlib-metadata
+Version: 8.6.1-r0
+Description: Read metadata from Python packages
+  Read metadata from Python packages.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: Apache-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-importlib-metadata
+Homepage: https://pypi.org/project/importlib-metadata/
+Depends: python3-core, python3-misc, python3-zipp
+Source: python3-importlib-metadata_8.6.1.bb
+Filename: python3-importlib-metadata_8.6.1-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 54924
+MD5Sum: 646430350ba36318173185fd7e249dc5
+
+Package: python3-inline-snapshot
+Version: 0.22.0-r0
+Description: golden master/snapshot/approval testing library which puts the values right into your source code
+  golden master/snapshot/approval testing library which puts the values
+  right into your source code.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-inline-snapshot
+Homepage: https://15r10nk.github.io/inline-snapshot
+Depends: python3-asttokens, python3-black, python3-click, python3-core, python3-executing, python3-rich, python3-tomli, python3-typing-extensions
+Source: python3-inline-snapshot_0.22.0.bb
+Filename: python3-inline-snapshot_0.22.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 115370
+MD5Sum: 0921a14451104983a0e7f42e886e02f6
+
+Package: python3-io
+Version: 3.13.4-r0.lex1
+Description: Python low-level I/O
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: libcrypto3 (>= 3.4.2), libssl3 (>= 3.4.2), musl (>= 1.2.5+git0+c47ad25ea3), python3-core, python3-math, python3-netclient
+Source: python3_3.13.4.bb
+Filename: python3-io_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 255010
+MD5Sum: 9167bf9e8556e3d7def7511febd0e82e
+
+Package: python3-isort
+Version: 6.0.1-r0
+Description: A Python utility / library to sort Python imports.
+  A Python utility / library to sort Python imports..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-isort
+Homepage: https://pypi.python.org/pypi/isort
+Depends: python3-compression, python3-core, python3-datetime, python3-difflib, python3-email, python3-numbers, python3-pprint, python3-profile, python3-shell
+Source: python3-isort_6.0.1.bb
+Filename: python3-isort_6.0.1-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 216328
+MD5Sum: f57e63ade79fc42b1890bf4f740c167b
+
+Package: python3-itsdangerous
+Version: 2.2.0-r0
+Description: Various helpers to pass trusted data to untrusted environments and back.
+  Various helpers to pass trusted data to untrusted environments and back..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-itsdangerous
+Homepage: https://github.com/mitsuhiko/itsdangerous
+Depends: python3-compression, python3-core, python3-json, python3-netclient, python3-simplejson
+Source: python3-itsdangerous_2.2.0.bb
+Filename: python3-itsdangerous_2.2.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 31572
+MD5Sum: e8ae2257f53b9d4cfb5efaf51aa2f4fe
+
+Package: python3-jinja2
+Version: 3.1.6-r0
+Description: Python Jinja2: A small but fast and easy to use stand-alone template engine written in pure python.
+  Python Jinja2: A small but fast and easy to use stand-alone template
+  engine written in pure python..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-jinja2
+Homepage: https://pypi.org/project/Jinja2/
+Depends: python3-asyncio, python3-core, python3-crypt, python3-io, python3-json, python3-markupsafe, python3-math, python3-netclient, python3-numbers, python3-pickle, python3-pprint, python3-shell, python3-threading
+Source: python3-jinja2_3.1.6.bb
+Filename: python3-jinja2_3.1.6-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 367964
+MD5Sum: adf7efef0cec10e651a71df9b080e88f
+
+Package: python3-json
+Version: 3.13.4-r0.lex1
+Description: Python JSON support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3_3.13.4.bb
+Filename: python3-json_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 46022
+MD5Sum: 56b2185a2dc292d5be539cd3c847f408
+
+Package: python3-jsonpointer
+Version: 3.0.0-r0
+Description: Resolve JSON Pointers in Python
+  Resolve JSON Pointers in Python.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-jsonpointer
+Homepage: https://github.com/stefankoegl/python-json-pointer
+Depends: python3-core, python3-json
+Source: python3-jsonpointer_3.0.0.bb
+Filename: python3-jsonpointer_3.0.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 12074
+MD5Sum: 3083d5f6ef8ea7280882c74cadea23a7
+
+Package: python3-jsonschema
+Version: 4.23.0-r0
+Description: An implementation of JSON Schema validation for Python
+  An implementation of JSON Schema validation for Python.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-jsonschema
+Homepage: https://github.com/python-jsonschema/jsonschema
+Depends: python3-attrs, python3-core, python3-datetime, python3-idna, python3-io, python3-json, python3-jsonpointer, python3-jsonschema-specifications, python3-netclient, python3-numbers, python3-pprint, python3-pyrsistent, python3-referencing, python3-rfc3339-validator, python3-rfc3987, python3-webcolors, python3-zipp
+Source: python3-jsonschema_4.23.0.bb
+Filename: python3-jsonschema_4.23.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 115976
+MD5Sum: 84f3bbf8986927bf1140bdcc1eb2d93c
+
+Package: python3-jsonschema-specifications
+Version: 2024.10.1-r0
+Description: The JSON Schema meta-schemas and vocabularies, exposed as a Registry
+  JSON support files from the JSON Schema Specifications (metaschemas,
+  vocabularies, etc.), packaged for runtime access from Python as a
+  referencing-based Schema Registry.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-jsonschema-specifications
+Homepage: https://pypi.org/project/jsonschema-specifications/
+Depends: python3-core
+Source: python3-jsonschema-specifications_2024.10.1.bb
+Filename: python3-jsonschema-specifications_2024.10.1-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 10828
+MD5Sum: 1d10b21dc8449e98388ddfcda9afec11
+
+Package: python3-jsonschema-tests
+Version: 4.23.0-r0
+Description: An implementation of JSON Schema validation for Python
+  An implementation of JSON Schema validation for Python.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-jsonschema
+Homepage: https://github.com/python-jsonschema/jsonschema
+Depends: python3-jsonschema
+Source: python3-jsonschema_4.23.0.bb
+Filename: python3-jsonschema-tests_4.23.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 108774
+MD5Sum: 625ab3620c16b1c39a89217250d13a2a
+
+Package: python3-lazy-object-proxy
+Version: 1.10.0-r0
+Description: A fast and thorough lazy object proxy
+  A fast and thorough lazy object proxy.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-2-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-lazy-object-proxy
+Homepage: https://python-lazy-object-proxy.readthedocs.io/
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3-lazy-object-proxy_1.10.0.bb
+Filename: python3-lazy-object-proxy_1.10.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 34372
+MD5Sum: 17170a9b8d1c9f2376deb4a71f4bc259
+
+Package: python3-logging
+Version: 3.13.4-r0.lex1
+Description: Python logging support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core, python3-io, python3-netserver, python3-pickle, python3-stringold, python3-threading
+Source: python3_3.13.4.bb
+Filename: python3-logging_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 123312
+MD5Sum: 5e25a337d6d2ed677e8b8ce267b1e9ff
+
+Package: python3-mailbox
+Version: 3.13.4-r0.lex1
+Description: Python mailbox format support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core, python3-datetime, python3-email, python3-io, python3-math, python3-mime, python3-netclient, python3-stringold
+Source: python3_3.13.4.bb
+Filename: python3-mailbox_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 57576
+MD5Sum: 41d10acb44462c140aa7aed6fb5b4bcb
+
+Package: python3-markupsafe
+Version: 3.0.2-r0
+Description: Implements a XML/HTML/XHTML Markup safe string for Python
+  Implements a XML/HTML/XHTML Markup safe string for Python.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-markupsafe
+Homepage: http://github.com/mitsuhiko/markupsafe
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core, python3-html, python3-stringold
+Source: python3-markupsafe_3.0.2.bb
+Filename: python3-markupsafe_3.0.2-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 18736
+MD5Sum: a4f3c34a00e15204ca24a5e79bea4b28
+
+Package: python3-math
+Version: 3.13.4-r0.lex1
+Description: Python math support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3_3.13.4.bb
+Filename: python3-math_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 47300
+MD5Sum: fe16988befc4fba2933e2e92e2797fab
+
+Package: python3-mccabe
+Version: 0.7.0-r0
+Description: python3-mccabe version 0.7.0-r0
+  McCabe checker, plugin for flake8
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-mccabe
+Homepage: https://github.com/PyCQA/mccabe
+Depends: python3-core
+Source: python3-mccabe_0.7.0.bb
+Filename: python3-mccabe_0.7.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 15650
+MD5Sum: 237d6af88e975a34ed3c8bec707670d2
+
+Package: python3-mime
+Version: 3.13.4-r0.lex1
+Description: Python MIME handling APIs
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core
+Source: python3_3.13.4.bb
+Filename: python3-mime_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 8122
+MD5Sum: 5a574b427d9696f32ae9a77ed5af32cf
+
+Package: python3-misc
+Version: 3.13.4-r0.lex1
+Description: The Python Programming Language
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-audio, python3-codecs, python3-core, python3-email, python3-numbers, python3-pickle, python3-pydoc
+Source: python3_3.13.4.bb
+Filename: python3-misc_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 1061544
+MD5Sum: e260833ef1e7cf00db55490408d0151a
+
+Package: python3-mmap
+Version: 3.13.4-r0.lex1
+Description: Python memory-mapped file support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3_3.13.4.bb
+Filename: python3-mmap_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 10354
+MD5Sum: b0adf7995e6fdd176b60d048cc9d4707
+
+Package: python3-mock
+Version: 5.2.0-r0
+Description: python3-mock version 5.2.0-r0
+  A Python Mocking and Patching Library for Testing
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-2-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-mock
+Homepage: https://pypi.python.org/pypi/mock
+Depends: python3-cmd2, python3-core, python3-mccabe, python3-pep8, python3-prettytable, python3-pyflakes, python3-pyparsing, python3-unittest
+Source: python3-mock_5.2.0.bb
+Filename: python3-mock_5.2.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 85658
+MD5Sum: 70924dfbbed2e96c940f7f0ecf2e0a2a
+
+Package: python3-modules
+Version: 3.13.4-r0.lex1
+Description: All Python modules
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-asyncio, python3-audio, python3-codecs, python3-compile, python3-compression, python3-core, python3-crypt, python3-ctypes, python3-curses, python3-datetime, python3-db, python3-debugger, python3-difflib, python3-doctest, python3-email, python3-ensurepip, python3-fcntl, python3-gdbm, python3-html, python3-idle, python3-image, python3-io, python3-json, python3-logging, python3-mailbox, python3-math, python3-mime, python3-misc, python3-mmap, python3-multiprocessing, python3-netclient, python3-netserver, python3-numbers, python3-pickle, python3-pkgutil, python3-plistlib, python3-pprint, python3-profile, python3-pydoc, python3-resource, python3-shell, python3-sqlite3, python3-statistics, python3-stringold, python3-syslog, python3-terminal, python3-threading, python3-tkinter, python3-tomllib, python3-unittest, python3-unixadmin, python3-venv, python3-xml, python3-xmlrpc, python3-zoneinfo
+Provides: python3
+Source: python3_3.13.4.bb
+Filename: python3-modules_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 910
+MD5Sum: a7fc6c841c23db59ea411bb3642b3d87
+
+Package: python3-multiprocessing
+Version: 3.13.4-r0.lex1
+Description: Python multiprocessing support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core, python3-crypt, python3-ctypes, python3-io, python3-math, python3-mmap, python3-netclient, python3-pickle, python3-threading
+Source: python3_3.13.4.bb
+Filename: python3-multiprocessing_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 232482
+MD5Sum: 70cd04550994391ad717bcf87fb1640f
+
+Package: python3-netclient
+Version: 3.13.4-r0.lex1
+Description: Python Internet Protocol clients
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: libuuid1 (>= 2.40.4), musl (>= 1.2.5+git0+c47ad25ea3), python3-core, python3-crypt, python3-datetime, python3-email, python3-io, python3-math, python3-mime, python3-stringold
+Source: python3_3.13.4.bb
+Filename: python3-netclient_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 272836
+MD5Sum: b28b54506510ba171c5b0c2dfcfd9a6c
+
+Package: python3-netserver
+Version: 3.13.4-r0.lex1
+Description: Python Internet Protocol servers
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core, python3-io
+Source: python3_3.13.4.bb
+Filename: python3-netserver_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 20254
+MD5Sum: 4699ba923d79fdb31a25882e55bf7335
+
+Package: python3-numbers
+Version: 3.13.4-r0.lex1
+Description: Python number APIs
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3_3.13.4.bb
+Filename: python3-numbers_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 244670
+MD5Sum: 2e09c037980bce22979a91170e11a262
+
+Package: python3-pathspec
+Version: 0.12.1-r0
+Description: Utility library for gitignore style pattern matching of file paths.
+  Utility library for gitignore style pattern matching of file paths..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MPL-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-pathspec
+Homepage: https://github.com/cpburnz/python-path-specification
+Depends: python3-core, python3-profile
+Source: python3-pathspec_0.12.1.bb
+Filename: python3-pathspec_0.12.1-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 52450
+MD5Sum: 4cecd49d220ff8f3757bbc85e19cd186
+
+Package: python3-pep8
+Version: 1.7.1-r0
+Description: python3-pep8 version 1.7.1-r0
+  Python style guide checker
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: Apache-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-pep8
+Homepage: https://github.com/PyCQA/pycodestyle
+Depends: python3-cmd2, python3-core, python3-prettytable, python3-pyparsing
+Source: python3-pep8_1.7.1.bb
+Filename: python3-pep8_1.7.1-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 74610
+MD5Sum: a7821966be02125efeed9c1d5821f54f
+
+Package: python3-pickle
+Version: 3.13.4-r0.lex1
+Description: Python serialisation/persistence support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3_3.13.4.bb
+Filename: python3-pickle_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 137824
+MD5Sum: 9abb423f0ec48e77ce3822b92f62c73a
+
+Package: python3-pkgutil
+Version: 3.13.4-r0.lex1
+Description: Python package extension utility support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core
+Source: python3_3.13.4.bb
+Filename: python3-pkgutil_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 634
+MD5Sum: 58b50c555a69ebc48eb1d3934e987ec8
+
+Package: python3-platformdirs
+Version: 4.3.7-r0
+Description: A small Python module for determining appropriate platform-specific dirs
+  A small Python module for determining appropriate platform-specific dirs.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-platformdirs
+Homepage: https://github.com/platformdirs/platformdirs
+Depends: python3-core
+Source: python3-platformdirs_4.3.7.bb
+Filename: python3-platformdirs_4.3.7-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 35662
+MD5Sum: f151b2ff2406277f84177b85787dfb9a
+
+Package: python3-plistlib
+Version: 3.13.4-r0.lex1
+Description: Generate and parse Mac OS X .plist files
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core, python3-datetime, python3-xml
+Source: python3_3.13.4.bb
+Filename: python3-plistlib_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 25852
+MD5Sum: c7be1a43ad0b05c11738e1ddf0368d17
+
+Package: python3-poetry-core
+Version: 2.1.1-r0
+Description: Poetry PEP 517 Build Backend
+  Poetry PEP 517 Build Backend
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: Apache-2.0 & BSD-2-Clause & BSD-3-Clause & MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-poetry-core
+Homepage: https://github.com/python-poetry/poetry-core
+Depends: python3-compression, python3-core, python3-crypt, python3-io, python3-json, python3-logging, python3-netclient, python3-pip, python3-pprint, python3-shell
+Source: python3-poetry-core_2.1.1.bb
+Filename: python3-poetry-core_2.1.1-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 767618
+MD5Sum: 2a0088616a4acaf5350e9e211b6f9f6a
+
+Package: python3-pprint
+Version: 3.13.4-r0.lex1
+Description: Python pretty-print support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core
+Source: python3_3.13.4.bb
+Filename: python3-pprint_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 18348
+MD5Sum: a71e11b102e4577ea6d16990fb561068
+
+Package: python3-prettytable
+Version: 3.16.0-r0
+Description: Python library for displaying tabular data in a ASCII table format
+  Python library for displaying tabular data in a ASCII table format.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-prettytable
+Homepage: http://code.google.com/p/prettytable
+Depends: python3-compression, python3-core, python3-html, python3-importlib-metadata, python3-json, python3-math, python3-wcwidth
+Source: python3-prettytable_3.16.0.bb
+Filename: python3-prettytable_3.16.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 79694
+MD5Sum: 2e990c3472b7bdb48ccc18eadd511b53
+
+Package: python3-process-tests
+Version: 3.0.0-r0
+Description: Tools for testing processes.
+  Tools for testing processes..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-2-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-process-tests
+Homepage: https://github.com/ionelmc/python-process-tests
+Depends: python3-core, python3-io, python3-logging, python3-unittest
+Source: python3-process-tests_3.0.0.bb
+Filename: python3-process-tests_3.0.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 12884
+MD5Sum: 226c716feb9578d9e8f4f8f3fd53e439
+
+Package: python3-profile
+Version: 3.13.4-r0.lex1
+Description: Python basic performance profiling support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3_3.13.4.bb
+Filename: python3-profile_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 54010
+MD5Sum: 3f0f5cf7d387e4f75bbb69f4f620f468
+
+Package: python3-py-cpuinfo
+Version: 9.0.0-r0
+Description: Get CPU info with pure Python 2 & 3
+  Get CPU info with pure Python 2 & 3.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-py-cpuinfo
+Homepage: https://github.com/workhorsy/py-cpuinfo
+Depends: python3-core, python3-ctypes, python3-datetime, python3-io, python3-json, python3-mmap, python3-multiprocessing, python3-netclient, python3-pickle, python3-pprint, python3-shell
+Source: python3-py-cpuinfo_9.0.0.bb
+Filename: python3-py-cpuinfo_9.0.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 64304
+MD5Sum: 2daf571c8f9f75fe973277621be5ac94
+
+Package: python3-pycurl
+Version: 7.45.6-r0
+Description: A Python Interface To The cURL library
+  PycURL is a Python interface to libcurl, the multiprotocol file transfer
+  library. Similarly to the urllib Python module, PycURL can be used to
+  fetch objects identified by a URL from a Python program
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-only | MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-pycurl
+Homepage: http://pycurl.io/
+Depends: libcrypto3 (>= 3.4.2), libcurl4 (>= 8.12.1), libssl3 (>= 3.4.2), musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3-pycurl_7.45.6.bb
+Filename: python3-pycurl_7.45.6-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 80140
+MD5Sum: ac015e77f0de0856e7496382702fa1d5
+
+Package: python3-pydantic
+Version: 2.11.2-r0
+Description: Data validation using Python type hinting
+  Data validation and settings management using Python type hints.Fast and
+  extensible, Pydantic plays nicely with your linters/IDE/brain. Define how
+  data should be in pure, canonical Python 3.7+; validate it with Pydantic.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-pydantic
+Homepage: https://github.com/samuelcolvin/pydantic
+Depends: python3-annotated-types, python3-core, python3-datetime, python3-image, python3-io, python3-json, python3-jsonschema, python3-logging, python3-netclient, python3-numbers, python3-profile, python3-pydantic-core, python3-typing-extensions, python3-typing-inspection, python3-tzdata, python3-zoneinfo
+Source: python3-pydantic_2.11.2.bb
+Filename: python3-pydantic_2.11.2-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 1044768
+MD5Sum: 14c1fcc2c0a0c5a695e3177f9a534edb
+
+Package: python3-pydantic-core
+Version: 2.33.1-r0.lex1
+Description: Provides the core functionality for pydantic validation and serialization.
+  This package provides the core functionality for pydantic validation and
+  serialization.Pydantic-core is currently around 17x faster than pydantic
+  V1.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-pydantic-core
+Homepage: https://github.com/pydantic/pydantic-core
+Depends: libgcc1 (>= 14.3.0), musl (>= 1.2.5+git0+c47ad25ea3), python3-compression, python3-core, python3-typing-extensions
+Source: python3-pydantic-core_2.33.1.bb
+Filename: python3-pydantic-core_2.33.1-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 1798114
+MD5Sum: 5b0cb5127b9a79852b95f71cf787f5e8
+
+Package: python3-pydoc
+Version: 3.13.4-r0.lex1
+Description: Python interactive help support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core, python3-io
+Source: python3_3.13.4.bb
+Filename: python3-pydoc_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 217102
+MD5Sum: 1b86c5d3ac70f19cf81143f95321c341
+
+Package: python3-pyflakes
+Version: 3.3.2-r0
+Description: passive checker of Python programs
+  passive checker of Python programs.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-pyflakes
+Homepage: https://github.com/PyCQA/pyflakes
+Depends: python3-core
+Source: python3-pyflakes_3.3.2.bb
+Filename: python3-pyflakes_3.3.2-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 168298
+MD5Sum: 3f7e3946188499aa5cfb9ab8cc4cc95c
+
+Package: python3-pylint
+Version: 3.3.6-r0
+Description: Pylint is a Python source code analyzer
+  Pylint is a Python source code analyzer.
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-pylint
+Homepage: https://www.pylint.org/
+Depends: python3-astroid, python3-core, python3-difflib, python3-dill, python3-isort, python3-json, python3-mccabe, python3-netserver, python3-numbers, python3-pkgutil, python3-platformdirs, python3-shell, python3-tomlkit
+Source: python3-pylint_3.3.6.bb
+Filename: python3-pylint_3.3.6-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 1158472
+MD5Sum: ea1c0c613e06e4aec56eeb97b54bb970
+
+Package: python3-pyperclip
+Version: 1.9.0-r0
+Description: python3-pyperclip version 1.9.0-r0
+  A cross-platform clipboard module for Python. (only handles plain text
+  for now)
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-pyperclip
+Homepage: https://github.com/asweigart/pyperclip
+Depends: python3-core, python3-ctypes
+Source: python3-pyperclip_1.9.0.bb
+Filename: python3-pyperclip_1.9.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 22588
+MD5Sum: b6d8efd36af85672b5643f5be32737f2
+
+Package: python3-pyproject-api
+Version: 1.8.0-r0
+Description: pyproject-api aims to abstract away interaction with pyproject.toml style projects in a flexible way.
+  pyproject-api aims to abstract away interaction with pyproject.toml style
+  projects in a flexible way..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-pyproject-api
+Homepage: https://pyproject-api.readthedocs.io
+Depends: python3-core, python3-packaging, python3-tomli
+Source: python3-pyproject-api_1.8.0.bb
+Filename: python3-pyproject-api_1.8.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 28870
+MD5Sum: 1d0f613c16765c70fcc7c8bb81207e44
+
+Package: python3-pyrsistent
+Version: 0.20.0-r0
+Description: Persistent/Immutable/Functional data structures for Python
+  Persistent/Immutable/Functional data structures for Python.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-pyrsistent
+Homepage: https://github.com/tobgu/pyrsistent
+Depends: python3-core, python3-numbers
+Source: python3-pyrsistent_0.20.0.bb
+Filename: python3-pyrsistent_0.20.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 118718
+MD5Sum: 6db544ea430ef5fab8fbc87d3545e5dd
+
+Package: python3-pytest-benchmark
+Version: 5.1.0-r0
+Description: A ``pytest`` fixture for benchmarking code. It will group the tests into rounds that are calibrated to the chosen timer.
+  A ``pytest`` fixture for benchmarking code. It will group the tests into
+  rounds that are calibrated to the chosen timer..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-2-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-pytest-benchmark
+Homepage: https://github.com/ionelmc/pytest-benchmark
+Depends: python3-aspectlib, python3-core, python3-py-cpuinfo, python3-pytest
+Source: python3-pytest-benchmark_5.1.0.bb
+Filename: python3-pytest-benchmark_5.1.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 105054
+MD5Sum: 3bc57fb8fa544543a70f4d17a03ba352
+
+Package: python3-pytest-cache
+Version: 1.0-r0
+Description: pytest plugin with mechanisms for caching across test runs
+  pytest plugin with mechanisms for caching across test runs.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-pytest-cache
+Homepage: http://bitbucket.org/hpk42/pytest-cache/
+Depends: python3-core, python3-execnet, python3-pprint, python3-py, python3-pytest
+Source: python3-pytest-cache_1.0.bb
+Filename: python3-pytest-cache_1.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 13194
+MD5Sum: b51f03af9206a7f92daaf513459b6e8f
+
+Package: python3-pytest-codspeed
+Version: 3.0.0-r0
+Description: Pytest plugin to create CodSpeed benchmarks
+  Pytest plugin to create CodSpeed benchmarks.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-pytest-codspeed
+Homepage: https://codspeed.io/
+Depends: python3-cffi, python3-core, python3-filelock, python3-pytest, python3-rich, python3-statistics
+Source: python3-pytest-codspeed_3.0.0.bb
+Filename: python3-pytest-codspeed_3.0.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 29646
+MD5Sum: 58045a3e4b17f136415d27288d1952fa
+
+Package: python3-pytest-lazy-fixtures
+Version: 1.1.2-r0
+Description: Allows you to use fixtures in @pytest.mark.parametrize.
+  Use your fixtures in @pytest.mark.parametrize. This project was inspired
+  by pytest-lazy-fixture.Improvements that have been made in this project:*
+  You can use fixtures in any data structures* You can access the
+  attributes of fixtures* You can use functions in fixtures
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-pytest-lazy-fixtures
+Homepage: https://github.com/dev-petrov/pytest-lazy-fixtures
+Depends: python3-core, python3-pytest
+Source: python3-pytest-lazy-fixtures_1.1.2.bb
+Filename: python3-pytest-lazy-fixtures_1.1.2-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 11110
+MD5Sum: aa8c5c8644a9c93b86353d69100f442a
+
+Package: python3-pytest-mock
+Version: 3.14.0-r0
+Description: Thin-wrapper around the mock package for easier use with pytest
+  Thin-wrapper around the mock package for easier use with pytest.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-pytest-mock
+Homepage: https://github.com/pytest-dev/pytest-mock/
+Depends: python3-core
+Source: python3-pytest-mock_3.14.0.bb
+Filename: python3-pytest-mock_3.14.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 22582
+MD5Sum: 03d62cbad4b079fd6e0b5ce9e4b26984
+
+Package: python3-pytest-runner
+Version: 6.0.1-r0
+Description: Invoke py.test as distutils command with dependency resolution
+  Invoke py.test as distutils command with dependency resolution.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-pytest-runner
+Homepage: https://pypi.org/project/pytest-runner/
+Depends: python3-core, python3-debugger, python3-io, python3-json, python3-setuptools
+Source: python3-pytest-runner_6.0.1.bb
+Filename: python3-pytest-runner_6.0.1-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 11750
+MD5Sum: 03eb8c4623b68b763825ac6dd59b334f
+
+Package: python3-pytest-timeout
+Version: 2.3.1-r0
+Description: py.test plugin to abort hanging tests
+  py.test plugin to abort hanging tests.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-pytest-timeout
+Homepage: https://github.com/pytest-dev/pytest-timeout/
+Depends: python3-core, python3-pytest
+Source: python3-pytest-timeout_2.3.1.bb
+Filename: python3-pytest-timeout_2.3.1-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 23728
+MD5Sum: 3cbc209a6294ac858076634c74f4f4af
+
+Package: python3-referencing
+Version: 0.36.2-r0
+Description: An implementation-agnostic implementation of JSON reference resolution.
+  An implementation-agnostic implementation of JSON reference resolution..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-referencing
+Homepage: https://github.com/python-jsonschema/referencing
+Depends: python3-core, python3-rpds-py
+Source: python3-referencing_0.36.2.bb
+Filename: python3-referencing_0.36.2-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 70840
+MD5Sum: aa239c2889268d0487edc72c23d7e3e8
+
+Package: python3-resource
+Version: 3.13.4-r0.lex1
+Description: Python resource control interface
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3_3.13.4.bb
+Filename: python3-resource_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 6310
+MD5Sum: dea71f2c4e0f718727fcfc820b02d05b
+
+Package: python3-rfc3339-validator
+Version: 0.1.4-r0
+Description: A pure python RFC3339 validator
+  A pure python RFC3339 validator.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-rfc3339-validator
+Homepage: https://github.com/naimetti/rfc3339-validator
+Depends: python3-core, python3-datetime, python3-six
+Source: python3-rfc3339-validator_0.1.4.bb
+Filename: python3-rfc3339-validator_0.1.4-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 3790
+MD5Sum: 3da198f02f017bc8153a0d4cda04493f
+
+Package: python3-rfc3987
+Version: 1.3.8-r0
+Description: Parsing and validation of URIs (RFC 3986) and IRIs (RFC 3987)
+  Parsing and validation of URIs (RFC 3986) and IRIs (RFC 3987).
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-3.0-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-rfc3987
+Homepage: https://pypi.org/project/rfc3987/
+Depends: python3-core
+Source: python3-rfc3987_1.3.8.bb
+Filename: python3-rfc3987_1.3.8-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 28574
+MD5Sum: 223ea0880da9cb991731398ff6449100
+
+Package: python3-rpds-py
+Version: 0.22.3-r0.lex1
+Description: Python bindings to the Rust rpds crate for persistent data structures.
+  Python bindings to the Rust rpds crate for persistent data structures..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-rpds-py
+Homepage: https://pypi.org/project/rpds-py/
+Depends: libgcc1 (>= 14.3.0), musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3-rpds-py_0.22.3.bb
+Filename: python3-rpds-py_0.22.3-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 289338
+MD5Sum: 61fb3d72ac0c1f659065c353e592f712
+
+Package: python3-shell
+Version: 3.13.4-r0.lex1
+Description: Python shell-like functionality
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core, python3-stringold
+Source: python3_3.13.4.bb
+Filename: python3-shell_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 22710
+MD5Sum: d0ba0761531d268188f7119682108efe
+
+Package: python3-simplejson
+Version: 3.20.1-r0
+Description: Simple, fast, extensible JSON encoder/decoder for Python
+  Simple, fast, extensible JSON encoder/decoder for Python.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-simplejson
+Homepage: https://cheeseshop.python.org/pypi/simplejson
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core, python3-io, python3-netserver, python3-numbers
+Source: python3-simplejson_3.20.1.bb
+Filename: python3-simplejson_3.20.1-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 71018
+MD5Sum: 4402d14b6a4a750dd15bd27ecc9405d8
+
+Package: python3-simplejson-tests
+Version: 3.20.1-r0
+Description: Simple, fast, extensible JSON encoder/decoder for Python
+  Simple, fast, extensible JSON encoder/decoder for Python.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-simplejson
+Homepage: https://cheeseshop.python.org/pypi/simplejson
+Depends: python3-simplejson, python3-unittest
+Source: python3-simplejson_3.20.1.bb
+Filename: python3-simplejson-tests_3.20.1-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 66020
+MD5Sum: 76741b93c0ea8a17c05b8a75bf007d10
+
+Package: python3-smmap
+Version: 6.0.0-r0
+Description: Python implementation of a sliding window memory map manager
+  A pure Python implementation of a sliding memory map to help unifying
+  memory mapped access on 32 and 64 bit systems and to help managing
+  resources more efficiently.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-smmap
+Homepage: http://github.com/gitpython-developers/GitPython
+Depends: python3-codecs, python3-core, python3-mmap
+Source: python3-smmap_6.0.0.bb
+Filename: python3-smmap_6.0.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 47352
+MD5Sum: 8faaa29c362a3fbfd88097c3c835d741
+
+Package: python3-sqlalchemy
+Version: 2.0.40-r0
+Description: python3-sqlalchemy version 2.0.40-r0
+  Python SQL toolkit and Object Relational Mapper that gives application
+  developers the full power and flexibility of SQL
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-sqlalchemy
+Homepage: https://www.sqlalchemy.org/
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-asyncio, python3-compression, python3-core, python3-json, python3-logging, python3-netclient, python3-numbers, python3-pickle, python3-profile, python3-threading, python3-typing-extensions
+Source: python3-sqlalchemy_2.0.40.bb
+Filename: python3-sqlalchemy_2.0.40-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 4720914
+MD5Sum: 91d6c8980483b21c2405fdaede13ab2c
+
+Package: python3-sqlite3
+Version: 3.13.4-r0.lex1
+Description: Python Sqlite3 database support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: libsqlite3-0 (>= 3.48.0), musl (>= 1.2.5+git0+c47ad25ea3), python3-core, python3-datetime
+Source: python3_3.13.4.bb
+Filename: python3-sqlite3_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 53760
+MD5Sum: d2dc6a01e319251d41c78ee3c99ebb74
+
+Package: python3-statistics
+Version: 3.13.4-r0.lex1
+Description: Basic statistics module
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core, python3-math, python3-numbers
+Source: python3_3.13.4.bb
+Filename: python3-statistics_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 48742
+MD5Sum: ed5d013a2addc4dd0dc0e41adc357242
+
+Package: python3-stringold
+Version: 3.13.4-r0.lex1
+Description: Common string operations
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core
+Source: python3_3.13.4.bb
+Filename: python3-stringold_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 9490
+MD5Sum: d66d8bf4c6249ba177f5946f09f1639f
+
+Package: python3-syslog
+Version: 3.13.4-r0.lex1
+Description: Python syslog interface
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3_3.13.4.bb
+Filename: python3-syslog_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 5400
+MD5Sum: 76773632f2da00d91b837b82730d810c
+
+Package: python3-terminal
+Version: 3.13.4-r0.lex1
+Description: Python terminal controlling support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core, python3-io
+Source: python3_3.13.4.bb
+Filename: python3-terminal_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 8594
+MD5Sum: 879d3749e3222f13c1e5f736e9dc8105
+
+Package: python3-tests
+Version: 3.13.4-r0.lex1
+Description: Python test suite
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: bash, python3-core, python3-modules
+Source: python3_3.13.4.bb
+Filename: python3-tests_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 16465134
+MD5Sum: e1686beb68873a2fced048f43ec8ec68
+
+Package: python3-threading
+Version: 3.13.4-r0.lex1
+Description: Python threading & synchronization support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3_3.13.4.bb
+Filename: python3-threading_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 18496
+MD5Sum: 433fe95f1742abedcd2ab49e31ae0772
+
+Package: python3-tkinter
+Version: 3.13.4-r0.lex1
+Description: Python Tcl/Tk bindings
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core
+Source: python3_3.13.4.bb
+Filename: python3-tkinter_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 197260
+MD5Sum: 92d37f662fab07410a27cbdb1e6ab0da
+
+Package: python3-tomli
+Version: 2.2.1-r0
+Description: A lil' TOML parser
+  Tomli is a Python library for parsing TOML. Tomli is fully compatible
+  with TOML v1.0.0.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-tomli
+Homepage: https://github.com/hukkin/tomli
+Depends: python3-core, python3-datetime, python3-stringold
+Source: python3-tomli_2.2.1.bb
+Filename: python3-tomli_2.2.1-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 30060
+MD5Sum: d704d317ce83218b9004611d6079002e
+
+Package: python3-tomlkit
+Version: 0.13.2-r0
+Description: Style preserving TOML library
+  Style preserving TOML library.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-tomlkit
+Homepage: https://pypi.org/project/tomlkit/
+Depends: python3-core, python3-datetime, python3-profile, python3-stringold
+Source: python3-tomlkit_0.13.2.bb
+Filename: python3-tomlkit_0.13.2-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 116026
+MD5Sum: 53c2323f3aed793f51e8deaa0a28a087
+
+Package: python3-tomllib
+Version: 3.13.4-r0.lex1
+Description: Provides an interface for parsing TOML
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core
+Source: python3_3.13.4.bb
+Filename: python3-tomllib_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 23136
+MD5Sum: df04e6388269cdbde78556b1d65e852f
+
+Package: python3-tornado
+Version: 6.5-r0
+Description: Tornado is an open source version of the scalable, non-blocking web server and tools that power FriendFeed.
+  Tornado is a Python web framework and asynchronous networking library,
+  originally developed at FriendFeed. By using non-blocking network I/O,
+  Tornado can scale to tens of thousands of open connections, making it
+  ideal for long polling, WebSockets, and other applications that require a
+  long-lived connection to each user.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: Apache-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-tornado
+Homepage: https://www.tornadoweb.org/en/stable/
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-asyncio, python3-certifi, python3-compression, python3-core, python3-ctypes, python3-email, python3-html, python3-json, python3-misc, python3-multiprocessing, python3-numbers, python3-pkgutil, python3-pycurl, python3-threading, python3-unittest
+Source: python3-tornado_6.5.bb
+Filename: python3-tornado_6.5-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 626506
+MD5Sum: 1ec7a64f224e0af33ac0d0b02463f945
+
+Package: python3-tornado-test
+Version: 6.5-r0
+Description: Tornado is an open source version of the scalable, non-blocking web server and tools that power FriendFeed.
+  Tornado is a Python web framework and asynchronous networking library,
+  originally developed at FriendFeed. By using non-blocking network I/O,
+  Tornado can scale to tens of thousands of open connections, making it
+  ideal for long polling, WebSockets, and other applications that require a
+  long-lived connection to each user.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: Apache-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-tornado
+Homepage: https://www.tornadoweb.org/en/stable/
+Depends: python3-unittest
+Source: python3-tornado_6.5.bb
+Filename: python3-tornado-test_6.5-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 471802
+MD5Sum: d7b10657ce915516a4755bf6b277f29c
+
+Package: python3-tox
+Version: 4.25.0-r0
+Description: Automate and standardize testing in Python. It is part of a larger vision of easing the packaging, testing and release process of Python software (alongside pytest and devpi).
+  Automate and standardize testing in Python. It is part of a larger vision
+  of easing the packaging, testing and release process of Python software
+  (alongside pytest and devpi)..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-tox
+Homepage: https://tox.readthedocs.org/
+Depends: python3-cachetools, python3-chardet, python3-colorama, python3-core, python3-filelock, python3-modules, python3-packaging, python3-platformdirs, python3-pluggy, python3-pyproject-api, python3-tomli, python3-virtualenv
+Source: python3-tox_4.25.0.bb
+Filename: python3-tox_4.25.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 388470
+MD5Sum: a929bb4d0a108779ddfe4c7fe7e87087
+
+Package: python3-typing-inspection
+Version: 0.4.0-r0
+Description: Runtime typing introspection tools
+  Runtime typing introspection tools.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-typing-inspection
+Homepage: https://github.com/pydantic/typing-inspection
+Depends: python3-core
+Source: python3-typing-inspection_0.4.0.bb
+Filename: python3-typing-inspection_0.4.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 24594
+MD5Sum: e1995f763c2afbbe993edb978052c837
+
+Package: python3-tzdata
+Version: 2025.2-r0
+Description: Provider of IANA time zone data
+  Provider of IANA time zone data.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: Apache-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-tzdata
+Homepage: https://github.com/python/tzdata
+Depends: python3-core
+Source: python3-tzdata_2025.2.bb
+Filename: python3-tzdata_2025.2-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 110742
+MD5Sum: 624b065399fd57ae674edd645f7386c5
+
+Package: python3-unittest
+Version: 3.13.4-r0.lex1
+Description: Python unit testing framework
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-asyncio, python3-core, python3-difflib, python3-io, python3-logging, python3-netclient, python3-numbers, python3-pprint, python3-stringold
+Source: python3_3.13.4.bb
+Filename: python3-unittest_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 176586
+MD5Sum: 4b58a97cea6c3eaca92d92fa0adc8b1d
+
+Package: python3-unixadmin
+Version: 3.13.4-r0.lex1
+Description: Python Unix administration support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core, python3-io
+Source: python3_3.13.4.bb
+Filename: python3-unixadmin_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 6740
+MD5Sum: fd84b5d327175adc9363bffc3fae14d7
+
+Package: python3-venv
+Version: 3.13.4-r0.lex1
+Description: Provides support for creating lightweight virtual environments with their own site directories, optionally isolated from system site directories.
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-core, python3-logging, python3-stringold
+Provides: python3-pyvenv
+Source: python3_3.13.4.bb
+Filename: python3-venv_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 28004
+MD5Sum: 80ff47206d0ea81c15bf4dd5b7f929b4
+
+Package: python3-virtualenv
+Version: 20.30.0-r0
+Description: A tool for creating isolated virtual python environments.
+  A tool for creating isolated virtual python environments..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-virtualenv
+Homepage: https://github.com/pypa/virtualenv
+Depends: python3-compression, python3-core, python3-distlib, python3-filelock, python3-json, python3-misc, python3-modules, python3-platformdirs
+Source: python3-virtualenv_20.30.0.bb
+Filename: python3-virtualenv_20.30.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 3855704
+MD5Sum: e56938a9236753b5c8f17207afc61bee
+
+Package: python3-webcolors
+Version: 24.8.0-r0
+Description: Simple Python module for working with HTML/CSS color definitions.
+  Simple Python module for working with HTML/CSS color definitions..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-webcolors
+Homepage: https://pypi.org/project/webcolors/
+Depends: python3-core, python3-stringold
+Source: python3-webcolors_24.8.0.bb
+Filename: python3-webcolors_24.8.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 26912
+MD5Sum: ef3139beed3f24ffc0427a1a2f14f7be
+
+Package: python3-werkzeug
+Version: 3.1.3-r0
+Description: The comprehensive WSGI web application library
+  Werkzeug started as simple collection of various utilities for WSGI
+  applications and has become one of the most advanced WSGI utility
+  modules. It includes a powerful debugger, full featured request and
+  response objects, HTTP utilities to handle entity tags, cache control
+  headers, HTTP dates, cookie handling, file uploads, a powerful URL
+  routing system and a bunch of community contributed addon modules.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-werkzeug
+Homepage: https://werkzeug.palletsprojects.com
+Depends: python3-compression, python3-core, python3-difflib, python3-json, python3-logging, python3-markupsafe, python3-profile
+Source: python3-werkzeug_3.1.3.bb
+Filename: python3-werkzeug_3.1.3-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 508058
+MD5Sum: fcdf802035dee5be676f7422376cd881
+
+Package: python3-wrapt
+Version: 1.17.2-r0
+Description: A Python module for decorators, wrappers and monkey patching.
+  A Python module for decorators, wrappers and monkey patching..
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-2-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-wrapt
+Homepage: https://wrapt.readthedocs.org/
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core, python3-stringold, python3-threading
+Source: python3-wrapt_1.17.2.bb
+Filename: python3-wrapt_1.17.2-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 58358
+MD5Sum: 57153431be16befe95cf23ac3e50bcfd
+
+Package: python3-xml
+Version: 3.13.4-r0.lex1
+Description: Python basic XML support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: libexpat1 (>= 2.7.1), musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: python3_3.13.4.bb
+Filename: python3-xml_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 241320
+MD5Sum: d2f4f08a13cd2fe44ef7a082240df9a9
+
+Package: python3-xmlrpc
+Version: 3.13.4-r0.lex1
+Description: Python XML-RPC support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-compression, python3-core, python3-datetime, python3-email, python3-html, python3-io, python3-mime, python3-netclient, python3-netserver, python3-numbers, python3-pydoc, python3-stringold, python3-xml
+Source: python3_3.13.4.bb
+Filename: python3-xmlrpc_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 61068
+MD5Sum: 8c8a777048990fe2d9d55512203caa5d
+
+Package: python3-zipapp
+Version: 3.13.4-r0.lex1
+Description: Tools to manage the creation of zip files containing Python code
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: python3-compression, python3-core
+Source: python3_3.13.4.bb
+Filename: python3-zipapp_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 8862
+MD5Sum: f80511b19dacb61438d4d048d78f7e65
+
+Package: python3-zipp
+Version: 3.21.0-r0
+Description: Backport of pathlib-compatible object wrapper for zip files
+  Backport of pathlib-compatible object wrapper for zip files.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3-zipp
+Homepage: https://github.com/jaraco/zipp
+Depends: python3-compression, python3-core, python3-math
+Source: python3-zipp_3.21.0.bb
+Filename: python3-zipp_3.21.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 19952
+MD5Sum: fd44f77d97cd8d44a24de969719778de
+
+Package: python3-zoneinfo
+Version: 3.13.4-r0.lex1
+Description: IANA time zone support
+  Python is a programming language that lets you work more quickly and
+  integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: PSF-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: python3
+Homepage: http://www.python.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core, python3-datetime
+Source: python3_3.13.4.bb
+Filename: python3-zoneinfo_3.13.4-r0.lex1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 45402
+MD5Sum: 8d780996d63b780c908af7a28f96674b
+
+Package: rage
+Version: 0.10.0-r0
+Description: Rust implementation of the age encryption tool
+  A simple, modern and secure file encryption tool
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT & Apache-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: rage
+Homepage: https://github.com/str4d/rage
+Depends: libgcc1 (>= 14.3.0), musl (>= 1.2.5+git0+c47ad25ea3)
+Source: rage_0.10.0.bb
+Filename: rage_0.10.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 1376834
+MD5Sum: f55d23ca3c1ed2aee2294de019026c7c
+
+Package: rtl-433
+Version: 25.12-r0
+Description: Generic data receiver for ISM band devices
+  Decode radio transmissions using RTL-SDR
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: rtl-433
+Homepage: https://github.com/merbanan/rtl_433
+Depends: libcrypto3 (>= 3.4.2), librtlsdr0 (>= 2.0.2), libssl3 (>= 3.4.2), libusb-1.0-0 (>= 1.0.27), musl (>= 1.2.5+git0+c47ad25ea3)
+Source: rtl-433_25.12.bb
+Filename: rtl-433_25.12-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 402822
+MD5Sum: a57a9c9063156f806e2f26fa108f9a2a
+
+Package: wireguard-tools
+Version: 1.0.20260223-r0
+Description: WireGuard userspace tools
+  Userspace utilities for configuring WireGuard tunnels, including wg and
+  wg-quick.
+Section: net
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: wireguard-tools
+Homepage: https://www.wireguard.com/
+Depends: bash, musl (>= 1.2.5+git0+c47ad25ea3)
+Source: wireguard-tools_1.0.20260223.bb
+Filename: wireguard-tools_1.0.20260223-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 37546
+MD5Sum: a5b3a2db1b8ee090c4aa44cc4f319271
