@@ -40,7 +40,12 @@ machine-specific ones (kernel modules).
 | `bluealsa` | Bluetooth audio |
 | `joe` | Joe's Own Editor |
 | `rtl-433`, `rtl-sdr` | RTL-SDR receivers |
+| `python3` | Calculinux's Python 3.13 rebuilt with `socket.AF_BLUETOOTH` (RFCOMM, L2CAP, HCI) |
+| `python3-benlink`, `-bleak`, `-dbus-fast`, `-pydantic`, `-flask` | Bluetooth control of Benshi radios (VR-N76, UV-Pro, GA5WB) and a small web UI |
 | kernel modules | USB Ethernet adapters and other modules Calculinux's kernel package leaves out |
+
+`bluez5-headers` only exists to build `python3`: it installs BlueZ's
+headers without building BlueZ, which would be a dependency loop.
 
 `lyra-term` (framebuffer font renderer, proof of concept) and `libtsm` are
 here as well but are not built by default.
